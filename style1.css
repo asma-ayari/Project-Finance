@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.full-page {
+    height: 100%;
+    width: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(assets/images/slide_02.jpg);
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+}
+
+.login-page {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-100%, -40%);
+    width: 400px;
+    background: transparent;
+    border-radius: 10px;
+    /*quote*/
+    color: #f1f1f1;
+}
+
+.login-page h1 {
+    text-align: center;
+    padding: 0 0 20px 0;
+    border-bottom: 1px solid #a8d268;
+}
+
+.input-group-login {
+    top: 150px;
+    position: absolute;
+    width: 280px;
+    transition: .5s;
+    color: #f1f1f1;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px 0;
+    margin: 5px 0;
+    border-left: 0;
+    border-top: 0;
+    border-right: 0;
+    border-bottom: 1px solid #a8d268;
+    outline: none;
+    background: transparent;
+    color: #f1f1f1;
+}
+
+a {
+    text-decoration: none;
+    color: #f1f1f1;
+    font-size: 13px;
+}
+
+.submit-btn {
+    width: 85%;
+    padding: 10px 30px;
+    cursor: pointer;
+    display: block;
+    margin: auto;
+    background: #a8d268;
+    border: 0;
+    outline: none;
+    border-radius: 30px;
+}
+
+.check-box {
+    margin: 30px 10px 34px 0;
+}
+
+span {
+    color: rgb(245, 240, 240);
+    font-size: 12px;
+    bottom: 68px;
+    position: absolute;
+}
+
+#login {
+    left: 50px;
+}
+
+#login input {
+    color: white;
+    font-size: 15;
+}
+
+.placeholder {
+    color: #f1f1f1;
+}
+
+#login input {
+    color: white;
+    font-size: 15;
+}
+form{
+    width: 500px;
+    border:2px solid #ccc;
+    padding: 30px;
+    border-radius: 15px;
+}
